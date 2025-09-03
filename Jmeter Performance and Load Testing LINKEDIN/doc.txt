@@ -1,0 +1,13 @@
+Jmeter Performance and Load testig from linkedin Learning
+
+--
+"Jmeterplugins.orh"
+
+Plugins bhi downoad krsaktey hain 
+1)3 basic Graphs
+2)5 additional Graphs
+--
+to make the plugin funtional
+
+-Copy the "jar" file of plugin and paste it to the "jmeter>lib folder"  
+-copy the "jar file plugin from ext folder" and paste it to the "jmeter>lib>ext folder" (only copy file with out manager) for all plugins same procedure.
